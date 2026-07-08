@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Instrument Serif", serif;
+  --font-body: "Inter", sans-serif;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.5rem;
+  --spacing-15: 3.75rem;
+  --spacing-112: 28rem;
+
+  --color-bg-base: var(--sem-bg-base);
+  --color-bg-elevated: var(--sem-bg-elevated);
+  --color-bg-contrast: var(--sem-bg-contrast);
+  --color-fg-primary: var(--sem-fg-primary);
+  --color-fg-muted: var(--sem-fg-muted);
+  --color-fg-inverted: var(--sem-fg-inverted);
+  --color-accent-primary: var(--sem-accent-primary);
+  --color-accent-on: var(--sem-accent-on);
+  --color-border-subtle: var(--sem-border-subtle);
+  --color-border-strong: var(--sem-border-strong);
+
+  --animate-fade-in: fade-in 1s ease-out forwards;
+  --animate-fade-up: fade-up 1s ease-out forwards;
+  --animate-wave: wave 2s infinite;
+
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-up {
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes wave {
+    0% { transform: rotate(0deg); }
+    10% { transform: rotate(14deg); }
+    20% { transform: rotate(-8deg); }
+    30% { transform: rotate(14deg); }
+    40% { transform: rotate(-4deg); }
+    50% { transform: rotate(10deg); }
+    60% { transform: rotate(0deg); }
+    100% { transform: rotate(0deg); }
+  }
+}
+
+/* ============================== */
+/* SEMANTIC TOKENS — per data-theme override */
+/* ============================== */
+:root {
+  --sem-bg-base: #0a0a0a;
+  --sem-bg-elevated: #1a1a1a;
+  --sem-bg-contrast: #fafaf7;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-fg-inverted: #0a0a0a;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+  --sem-border-strong: #fafaf7;
+  --candy-bg-color: #1a1a1a;
+}
+
+.light {
+  --sem-bg-base: #fafaf7;
+  --sem-bg-elevated: #ffffff;
+  --sem-bg-contrast: #0a0a0a;
+  --sem-fg-primary: #0a0a0a;
+  --sem-fg-muted: #525252;
+  --sem-fg-inverted: #fafaf7;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: #e5e5e5;
+  --sem-border-strong: #0a0a0a;
+  --candy-bg-color: #f5f5f5;
+}
+
+[data-theme="loader"] {
+  --sem-bg-base: #0a0a0a;
+  --sem-bg-elevated: #1a1a1a;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="hero"] {
+  --sem-bg-base: #0a0a0a;
+  --sem-bg-elevated: #1a1a1a;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="projects"] {
+  --sem-bg-base: #0a0a0a;
+  --sem-bg-elevated: #1a1a1a;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="skills"] {
+  --sem-bg-base: #0a0a0a;
+  --sem-bg-elevated: #1a1a1a;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+  --candy-bg-color: #1a1a1a;
+}
+
+[data-theme="testimonials"] {
+  --sem-bg-base: #111111;
+  --sem-bg-elevated: #1f1f1f;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="nav"] {
+  --sem-bg-base: #0a0a0a;
+  --sem-bg-elevated: #1a1a1a;
+  --sem-fg-primary: #fafaf7;
+  --sem-fg-muted: #a3a3a3;
+  --sem-accent-primary: #e8ff3a;
+  --sem-accent-on: #0a0a0a;
+  --sem-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+/* ============================== */
+/* BASE                            */
+/* ============================== */
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--sem-bg-base);
+  color: var(--sem-fg-primary);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
